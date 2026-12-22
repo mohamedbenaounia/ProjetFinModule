@@ -3,3 +3,8 @@ target/
 *.iml
 .vscode/
 .DS_Store
+
+# Angular
+frontend-ebank/node_modules/
+frontend-ebank/dist/
+frontend-ebank/.angular/
