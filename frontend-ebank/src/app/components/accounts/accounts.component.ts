@@ -1,4 +1,4 @@
-﻿import { Component, OnInit } from '@angular/core';
+import { Component, OnInit } from '@angular/core';
 import { BankAccount } from '../../models/bank-account.model';
 import { AccountService } from '../../services/account.service';
 

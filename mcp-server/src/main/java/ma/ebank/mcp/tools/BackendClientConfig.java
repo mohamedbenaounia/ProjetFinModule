@@ -1,4 +1,4 @@
-﻿package ma.ebank.mcp.tools;
+package ma.ebank.mcp.tools;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;

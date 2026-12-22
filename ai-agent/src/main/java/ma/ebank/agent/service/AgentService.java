@@ -1,4 +1,4 @@
-﻿package ma.ebank.agent.service;
+package ma.ebank.agent.service;
 
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.tool.ToolCallbackProvider;

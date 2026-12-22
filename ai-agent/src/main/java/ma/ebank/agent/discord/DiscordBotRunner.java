@@ -1,4 +1,4 @@
-﻿package ma.ebank.agent.discord;
+package ma.ebank.agent.discord;
 
 import ma.ebank.agent.service.AgentService;
 import net.dv8tion.jda.api.JDABuilder;

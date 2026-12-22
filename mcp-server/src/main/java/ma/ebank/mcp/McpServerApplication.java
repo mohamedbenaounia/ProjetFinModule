@@ -1,4 +1,4 @@
-﻿package ma.ebank.mcp;
+package ma.ebank.mcp;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

@@ -1,4 +1,4 @@
-﻿# Rapport de projet — E-Bank Micro-services (Parties 1, 2 et 3)
+# Rapport de projet — E-Bank Micro-services (Parties 1, 2 et 3)
 
 ## 1. Informations générales
 - **Projet** : E-Bank — Architecture micro-services (travail individuel)

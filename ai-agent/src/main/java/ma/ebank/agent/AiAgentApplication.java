@@ -1,4 +1,4 @@
-﻿package ma.ebank.agent;
+package ma.ebank.agent;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

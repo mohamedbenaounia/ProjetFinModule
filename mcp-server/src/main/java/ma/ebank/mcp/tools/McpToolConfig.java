@@ -1,4 +1,4 @@
-﻿package ma.ebank.mcp.tools;
+package ma.ebank.mcp.tools;
 
 import org.springframework.ai.tool.ToolCallbackProvider;
 import org.springframework.ai.tool.method.MethodToolCallbackProvider;

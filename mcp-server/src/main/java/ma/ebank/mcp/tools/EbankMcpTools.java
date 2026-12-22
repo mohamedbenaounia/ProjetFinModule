@@ -1,4 +1,4 @@
-﻿package ma.ebank.mcp.tools;
+package ma.ebank.mcp.tools;
 
 import org.springframework.ai.tool.annotation.Tool;
 import org.springframework.ai.tool.annotation.ToolParam;

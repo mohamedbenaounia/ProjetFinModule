@@ -1,4 +1,4 @@
-﻿# E-Bank — Architecture micro-services (Parties 1, 2, 3)
+# E-Bank — Architecture micro-services (Parties 1, 2, 3)
 
 Projet Spring Boot / Spring Cloud / Spring AI / Angular.
 
