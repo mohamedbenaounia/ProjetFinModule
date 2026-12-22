@@ -1,0 +1,23 @@
+﻿<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" routerLink="/"><i class="bi bi-bank2"></i> E-Bank</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" routerLink="/customers" routerLinkActive="active">Clients</a></li>
+        <li class="nav-item"><a class="nav-link" routerLink="/accounts" routerLinkActive="active">Comptes</a></li>
+        <li class="nav-item"><a class="nav-link" routerLink="/chat" routerLinkActive="active"><i class="bi bi-robot"></i> Agent AI</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<main class="container py-4">
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="text-center text-muted py-4 small">
+  E-Bank Microservices — Spring Cloud, Spring AI, MCP, Angular
+</footer>
