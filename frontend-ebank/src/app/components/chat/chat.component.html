@@ -1,0 +1,25 @@
+﻿<div class="d-flex justify-content-between align-items-center mb-3">
+  <h2 class="page-title m-0"><i class="bi bi-robot"></i> Agent AI E-Bank</h2>
+</div>
+
+<div class="card">
+  <div class="card-body" style="height: 420px; overflow-y: auto; background:#fafafa;">
+    <div *ngFor="let m of messages" class="mb-3 d-flex" [class.justify-content-end]="m.role === 'user'">
+      <div class="p-3 rounded-3" [ngClass]="m.role === 'user' ? 'bg-primary text-white' : 'bg-white border'"
+           style="max-width: 75%; white-space: pre-wrap;">
+        <div class="small fw-semibold mb-1">{{ m.role === 'user' ? 'Vous' : 'Agent AI' }}</div>
+        <div>{{ m.text }}</div>
+      </div>
+    </div>
+    <div *ngIf="loading" class="text-muted small">L'agent réfléchit...</div>
+  </div>
+  <div class="card-footer bg-white">
+    <form class="d-flex gap-2" (ngSubmit)="send()">
+      <input class="form-control" [(ngModel)]="input" name="message" placeholder="Ex: Donne la liste des clients" [disabled]="loading">
+      <button class="btn btn-primary" type="submit" [disabled]="loading || !input.trim()">
+        <i class="bi bi-send"></i> Envoyer
+      </button>
+    </form>
+    <div class="small text-muted mt-2">Le chatbot utilise Spring AI + MCP pour interroger les micro-services.</div>
+  </div>
+</div>
