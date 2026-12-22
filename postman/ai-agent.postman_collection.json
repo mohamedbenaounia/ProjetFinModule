@@ -1,0 +1,60 @@
+﻿{
+  "info": {
+    "name": "E-Bank AI Agent (Part 2)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "Tests du chatbot Spring AI connecté aux micro-services via MCP"
+  },
+  "variable": [
+    { "key": "agent", "value": "http://localhost:8087" },
+    { "key": "mcp", "value": "http://localhost:8085" }
+  ],
+  "item": [
+    {
+      "name": "Chat - Lister les clients",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{agent}}/chat",
+        "body": { "mode": "raw", "raw": "{\n  \"message\": \"Donne moi la liste des clients\"\n}" }
+      }
+    },
+    {
+      "name": "Chat - Détails client 1",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{agent}}/chat",
+        "body": { "mode": "raw", "raw": "{\n  \"message\": \"Donne moi les informations du client 1\"\n}" }
+      }
+    },
+    {
+      "name": "Chat - Comptes bancaires",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{agent}}/chat",
+        "body": { "mode": "raw", "raw": "{\n  \"message\": \"Affiche la liste des comptes bancaires avec le nom du client\"\n}" }
+      }
+    },
+    {
+      "name": "Chat - Comptes du client 2",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{agent}}/chat",
+        "body": { "mode": "raw", "raw": "{\n  \"message\": \"Quels sont les comptes du client 2 ?\"\n}" }
+      }
+    },
+    {
+      "name": "Chat - GET (query param)",
+      "request": {
+        "method": "GET",
+        "url": "{{agent}}/chat?message=Bonjour%2C%20que%20peux-tu%20faire%20%3F"
+      }
+    },
+    {
+      "name": "MCP Server - SSE endpoint (health check)",
+      "request": { "method": "GET", "url": "{{mcp}}/actuator/health" }
+    }
+  ]
+}
