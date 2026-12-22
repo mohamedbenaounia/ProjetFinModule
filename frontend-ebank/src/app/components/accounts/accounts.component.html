@@ -1,0 +1,33 @@
+﻿<div class="d-flex justify-content-between align-items-center mb-3">
+  <h2 class="page-title m-0"><i class="bi bi-bank"></i> Comptes bancaires</h2>
+  <button class="btn btn-outline-primary btn-sm" (click)="load()"><i class="bi bi-arrow-clockwise"></i> Actualiser</button>
+</div>
+
+<div *ngIf="loading" class="alert alert-info">Chargement...</div>
+<div *ngIf="error" class="alert alert-danger">{{ error }}</div>
+
+<div class="card" *ngIf="!loading">
+  <div class="table-responsive">
+    <table class="table table-hover mb-0">
+      <thead class="table-light">
+        <tr><th>ID</th><th>Type</th><th>Solde</th><th>Devise</th><th>Client</th><th>Date</th></tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let a of accounts">
+          <td class="small text-muted">{{ a.accountId }}</td>
+          <td><span class="badge" [ngClass]="badgeClass(a.type)">{{ a.type }}</span></td>
+          <td class="fw-semibold">{{ a.balance | number:'1.2-2' }}</td>
+          <td>{{ a.currency }}</td>
+          <td>
+            <span *ngIf="a.customer">{{ a.customer.firstName }} {{ a.customer.lastName }}</span>
+            <span *ngIf="!a.customer" class="text-muted">#{{ a.customerId }}</span>
+          </td>
+          <td>{{ a.createdAt }}</td>
+        </tr>
+        <tr *ngIf="accounts.length === 0">
+          <td colspan="6" class="text-center text-muted py-4">Aucun compte trouvé.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
